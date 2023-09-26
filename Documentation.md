@@ -1,6 +1,6 @@
 ## IEEE-830
-(Contenido ieee)
-
+Se adjunta el estándar IEEE830 correspondiente al [Proyecto A.M.P.A - Aplicación móvil 2023](https://drive.google.com/file/d/1OxrwSgqDKnZFAPPx50MMRYh7M3jpHuND/view?usp=drive_link)
+ 
 
 ## Casos de Uso
 Se adjunta el archivo con la documentación correspondiente a los casos de uso:
