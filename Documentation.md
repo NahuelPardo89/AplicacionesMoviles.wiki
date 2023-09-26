@@ -1,1 +1,0 @@
-* Documentacion correspondiente al proyecto
