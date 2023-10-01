@@ -9,7 +9,9 @@ Se adjunta el archivo con la documentación correspondiente a los casos de uso:
 
 ## Diagrama de clases
 
-(Contenido diagrama de clases)
+
+![image](https://github.com/NahuelPardo89/AplicacionesMoviles/assets/106750741/d4671c10-e855-4ad7-be37-1c6fc75bae70)
+
 
 
 ## Script SQL
@@ -18,5 +20,7 @@ Se adjunta el archivo con la documentación correspondiente a los casos de uso:
 
 
 ## DER - Modelo relacional
+![image](https://github.com/NahuelPardo89/AplicacionesMoviles/assets/106750741/b1515ad5-a6e2-4d6a-930b-9262081304b6)
+
 
 (Contenido der-modelo relacional)
