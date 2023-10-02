@@ -2,7 +2,7 @@
 Se adjunta el estándar IEEE830 correspondiente al [Proyecto A.M.P.A - Aplicación móvil 2023](https://drive.google.com/file/d/1OxrwSgqDKnZFAPPx50MMRYh7M3jpHuND/view?usp=drive_link)
 
 La documentación del diseño y del código de la aplicación se encuentran en el anexo I del estándar IEEE830
-[Anexo I - IEEE830 (documentación diseño y código)](https://drive.google.com/file/d/1wohC4E070KfYoUyIlUObSWPEhrgujAIh/view?usp=sharing)
+[Anexo I - IEEE830 (documentación diseño y código)](https://docs.google.com/document/d/1uV56I6TRUCqg_MZqgrNG9j4DtgNn05vP/edit?usp=sharing&ouid=113263811530677671771&rtpof=true&sd=true)
  
 
 ## Casos de Uso
