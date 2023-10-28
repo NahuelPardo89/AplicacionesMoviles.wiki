@@ -4,8 +4,10 @@
 ### Actividad  Testing automatizado Selenium - Swags Labs
 https://drive.google.com/file/d/1X8b1d2Xx2Y-TV34wON-sO6Uitm7fGWEZ/view?usp=sharing
 
-| Encabezado 1 | Encabezado 2 | Encabezado 3 |
-|-------------|-------------|-------------|
-| Fila 1, C1  | Fila 1, C2  | Fila 1, C3  |
-| Fila 2, C1  | Fila 2, C2  | Fila 2, C3  |
-| Fila 3, C1  | Fila 3, C2  | Fila 3, C3  |
+| ID | OBJETIVO | PRIORIDAD | TRAZABILIDAD | PRECONDICIONES| ENTRADAS | RESULTADOS ESPERADOS | RESULTADOS REALES |
+|--------------|--------------|--------------|--------------|--------------|--------------|--------------|--------------|
+| Fila 1, C1   | Fila 1, C2   | Fila 1, C3   | Fila 1, C4   | Fila 1, C5   | Fila 1, C6   | Fila 1, C7   | Fila 1, C8   |
+| Fila 2, C1   | Fila 2, C2   | Fila 2, C3   | Fila 2, C4   | Fila 2, C5   | Fila 2, C6   | Fila 2, C7   | Fila 2, C8   |
+| Fila 3, C1   | Fila 3, C2   | Fila 3, C3   | Fila 3, C4   | Fila 3, C5   | Fila 3, C6   | Fila 3, C7   | Fila 3, C8   |
+| Fila 4, C1   | Fila 4, C2   | Fila 4, C3   | Fila 4, C4   | Fila 4, C5   | Fila 4, C6   | Fila 4, C7   | Fila 4, C8   |
+| Fila 5, C1   | Fila 5, C2   | Fila 5, C3   | Fila 5, C4   | Fila 5, C5   | Fila 5, C6   | Fila 5, C7   | Fila 5, C8   |
