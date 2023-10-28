@@ -4,23 +4,9 @@
 ### Actividad  Testing automatizado Selenium - Swags Labs
 https://drive.google.com/file/d/1X8b1d2Xx2Y-TV34wON-sO6Uitm7fGWEZ/view?usp=sharing
 
-| ID | OBJETIVO | PRIORIDAD | TRAZABILIDAD | PRECONDICIONES| ENTRADAS | RESULTADOS ESPERADOS | RESULTADOS REALES |
-|--------------|--------------|--------------|--------------|--------------|--------------|--------------|--------------|
-| CP1   | ngresar a 
-https://www.
-saucedemo.co
-m/ sin datos 
-de entrada   | Ingresar a 
-https://www.
-saucedemo.co
-m/ sólo con 
-usuario   | Ingresar a 
-https://www.
-saucedemo.co
-m/ sólo con 
-contraseña
-   | Fila 1, C5   | Fila 1, C6   | Fila 1, C7   | Fila 1, C8   |
-| CP2   | Fila 2, C2   | Fila 2, C3   | Fila 2, C4   | Fila 2, C5   | Fila 2, C6   | Fila 2, C7   | Fila 2, C8   |
-| CP3  | Fila 3, C2   | Fila 3, C3   | Fila 3, C4   | Fila 3, C5   | Fila 3, C6   | Fila 3, C7   | Fila 3, C8   |
-| CP4   | Fila 4, C2   | Fila 4, C3   | Fila 4, C4   | Fila 4, C5   | Fila 4, C6   | Fila 4, C7   | Fila 4, C8   |
-| CP5   | Fila 5, C2   | Fila 5, C3   | Fila 5, C4   | Fila 5, C5   | Fila 5, C6   | Fila 5, C7   | Fila 5, C8   |
+|ID|Objetivo|Prioridad|Trazabilidad|Precondiciones|Entradas|Resultados Esperados|Resultados Reales|
+|CP1|Ingresar a  https://www. saucedemo.co m/ sin datos  de entrada|1|Ingresar a  https://w ww.sauce demo.com / ,  presionar  Login|Sitio de prueba  https://www.sau cedemo.com/ en  accesible|Nombre de  Usuario y  Contraseña sin  valor|Visualizar un  mensaje que  detalle que  los campos  deben tener  valor|Se visualiza el  siguiente  mensaje: Se  requiere nombre  de usuario|
+|CP2|Ingresar a  https://www. saucedemo.co m/ sólo con  usuario|2|Ingresar a  https://w ww.sauce demo.com / , ingresar  sólo  Nombre  de  Usuario,  presionar  Login|Sitio de prueba  https://www.sau cedemo.com/ en  accesible|Nombre de  Usuario con  valor y  Contraseña sin  valor|Visualizar un  mensaje que  detalle que el  campo  Contraseña  tiene que  tener un valor|Se visualiza el  siguiente  mensaje: se  requiere  contraseña|
+|CP3|Ingresar a  https://www. saucedemo.co m/ sólo con  contraseña|3| Ingresar a  https://w ww.sauce demo.com / , ingresar  sólo el  campo  Usuario,  presionar  Login|Sitio de prueba  https://www.sau cedemo.com/ en  accesible|Nombre de  Usuario sin  valor y  Contraseña con  valor|Visualizar un  mensaje que  detalle que el  campo  Nombre de  Usuario tiene  que tener un  valo|Se visualiza el  siguiente  mensaje: se  requiere nombre  de usuario|
+|CP4|Ingresar a  https://www. saucedemo.co m/ con  usuario y  contraseña no  válidos|4| Ingresar a  https://w ww.sauce demo.com / , ingresar  Nombre  de Usuario  y  contraseñ a  aleatorio,  presionar  Login|Sitio de prueba  https://www.sau cedemo.com/ en  accesible|Nombre de  Usuario con  valor y  Contraseña con  valor aleatorio|Visualizar un  mensaje que  detalle que  no  coresponde a  un usuario  registrado|Se visualiza el  siguiente  mensaje: El  nombre de  usuario y la  contraseña no  coinciden con  ningún usuario  en este servicio|
+|CP5|Ingresar a  https://www. saucedemo.co m/ con  usuario y  contraseña  válido|5| Ingresar a  https://w ww.sauce demo.com / , ingresar  Nombre  de Usuario  y  contraseñ a válidos",  presiona|Sitio de prueba  https://www.sau cedemo.com/ en  accesible, contar  con usuario y  contraseña  válido|Nombre de  Usuario  "standard_user " y contraseña  "secret_sauce|Visualizar la  página  https://www. saucedemo.c om/inventory .html|Se visualiza el  contenido de la  página  https://www.sau cedemo.com/inv entory.html|
