@@ -18,7 +18,12 @@ Se adjunta el archivo con la documentación correspondiente a los casos de uso:
 
 
 
+
 ## DER - Modelo relacional
+
+![derAMPA](https://github.com/NahuelPardo89/AplicacionesMoviles/assets/106750741/4bc1e4fb-ce1c-4ee4-bed6-c42e52529656)
+
+## MODELO RELACIONAL
 ![image](https://github.com/NahuelPardo89/AplicacionesMoviles/assets/106750741/b1515ad5-a6e2-4d6a-930b-9262081304b6)
 
 
