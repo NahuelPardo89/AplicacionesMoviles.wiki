@@ -256,4 +256,106 @@ Se recuerda que los comentarios y el feedback son esenciales para la mejora cont
 
 ## **Sprint 2**
 ### Scrum Planning Meeting
+
+Objetivo Principal: El objetivo principal de esta Scrum Planning Meeting es planificar y definir las actividades y tareas que se llevarán a cabo en el Sprint 2 del proyecto de aplicaciones móviles, garantizando un entendimiento común entre el equipo y estableciendo un compromiso claro.
+
+Agenda:
+
+Visión General del Proyecto (10 minutos):
+
+Breve presentación del proyecto y su contexto.
+Revisión de los objetivos generales del proyecto.
+Alcance del proyecto y beneficios esperados.
+
+Definición de Requerimientos (15 minutos):
+
+Revisión detallada de los requisitos del Sprint 2.
+Discusión sobre cualquier aclaración necesaria de los requisitos.
+Confirmación de los requisitos a abordar en el Sprint.
+
+User Stories y Tareas (30 minutos):
+
+Desglose de las User Stories relacionadas con el Sprint 2.
+Desglose de las tareas necesarias para completar cada User Story.
+Asignación de tareas a miembros del equipo.
+
+Compromiso del Equipo (10 minutos):
+
+Confirmación por parte del equipo sobre su capacidad para completar las tareas asignadas durante el Sprint.
+Identificación y discusión de cualquier preocupación o impedimento que el equipo necesite abordar.
+
+Cierre de la Reunión (5 minutos):
+
+Resumen de los acuerdos y compromisos tomados durante la reunión.
+Confirmación de la fecha de inicio del Sprint 2.
+Recordatorio de las fechas límite y entregables específicos para este sprint.
+
+Requisitos Específicos del Sprint 2:
+
+Desarrollo de funcionalidades completas, incluyendo diseño e integración.
+Implementación de dos operaciones CRUD básicas, una para productos/servicios y otra para clientes/usuarios.
+Actualización de la documentación según los estándares IEEE830.
+Mantener el tablero Kanban actualizado con el progreso del proyecto y cerrar las issues finalizadas.
+Actualizar el repositorio en GitHub como respaldo del proyecto.
+Exportar la aplicación en un archivo para pruebas y subirla a GitHub.
+Realizar una demo final en video grupal que describa todas las funcionalidades de la aplicación.
+Opcional: Publicar la aplicación.
+Realizar pruebas de accesibilidad y documentar el proceso en un video de 1 minuto.
+Automatizar pruebas utilizando Selenium IDE según las especificaciones proporcionadas.
+Organizar el proyecto en la rama "main" de GitHub con las carpetas "Documentación," "App" (nombre de la app en Java), y un archivo zip/apk de la aplicación, junto con un "readme.md."
+
 ### Scrum Daily Meetings
+
+Daily Scrum Meeting 1 - Sprint 2
+Fecha: 06/10/23
+Resumen:
+
+El equipo revisó el progreso de las tareas del Sprint 2.
+Se comenzó la implementación del CRUD básico para productos/servicios.
+Se discutió la actualización de la documentación IEEE830 y el tablero Kanban en el proyecto.
+Se acordó la exportación de la aplicación para pruebas y su subida a GitHub.
+Se planificó la automatización de pruebas con Selenium IDE.
+Se creó una branch feature para el desarrollo de nuevas funcionalidades.
+
+Daily Scrum Meeting 2 - Sprint 2
+Fecha: 13/10/23
+Resumen:
+
+El equipo compartió el estado actual de las tareas del Sprint 2.
+Se avanzó en la implementación del CRUD para clientes/usuarios.
+Se actualizó la documentación IEEE830 y se cerraron las issues en el tablero Kanban.
+Se completó la exportación de la aplicación para pruebas y se subió a GitHub.
+Se discutió el progreso en la automatización de pruebas con Selenium IDE.
+Se revisaron las tareas asignadas en la branch feature.
+
+Daily Scrum Meeting 3 - Sprint 2
+Fecha: 18/10/23
+Resumen:
+
+El equipo evaluó el progreso de las tareas del Sprint 2.
+Se trabajó en la actualización del proyecto en GitHub.
+Se discutió la estrategia para el video grupal de demostración de funcionalidades.
+Se avanzó en la automatización de pruebas con Selenium IDE.
+Se planificaron los casos de prueba y se documentaron en la página de WIKI de Testing.
+Se coordinó la revisión de código antes del cierre del Sprint.
+
+Daily Scrum Meeting 4 - Sprint 2
+Fecha: 22/10/23
+Resumen:
+
+El equipo compartió el estado de avance en las tareas del Sprint 2.
+Se finalizó la incorporación de cambios en la branch feature.
+Se avanzó en la maquetación de las pantallas de Activity.
+Se discutió la estrategia de integración de las branches individuales en la rama "main" en GitHub.
+Se coordinó una revisión de código antes del cierre del Sprint.
+
+Daily Scrum Meeting 5 - Sprint 2 (Preparación para la Sprint Review)
+Fecha: 27/10/23
+Resumen:
+
+El equipo revisó el estado final de las tareas del Sprint 2.
+Se demostró el progreso en la automatización de pruebas con Selenium IDE.
+Se completaron los casos de prueba y se documentaron adecuadamente en la página de WIKI de Testing.
+Todas las pantallas de Activity están maquetadas.
+Se finalizó la incorporación de cambios en la branch feature.
+Se aseguró de que todos los entregables estén listos para la Sprint Review.
