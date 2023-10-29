@@ -19,7 +19,7 @@ Se adjunta el archivo con la documentación correspondiente a los casos de uso:
 
 
 
-## DER - Modelo relacional
+## DIAGRAMA ENTIDAD RELACIÓN
 
 ![derAMPA](https://github.com/NahuelPardo89/AplicacionesMoviles/assets/106750741/4bc1e4fb-ce1c-4ee4-bed6-c42e52529656)
 
