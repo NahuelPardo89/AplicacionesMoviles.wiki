@@ -9,19 +9,15 @@ La documentación del diseño y del código de la aplicación se encuentran en e
 Se adjunta el archivo con la documentación correspondiente a los casos de uso:
 [Casos de uso Aplicacion movil A.M.P.A. 2023.pdf](https://github.com/NahuelPardo89/AplicacionesMoviles/files/12721414/Casos.de.uso.Aplicacion.movil.A.M.P.A.2023.pdf)
 
+## DIAGRAMA ENTIDAD RELACIÓN
+
+![derAMPA](https://github.com/NahuelPardo89/AplicacionesMoviles/assets/106750741/4bc1e4fb-ce1c-4ee4-bed6-c42e52529656)
 
 ## Diagrama de clases
 
 
 ![image](https://github.com/NahuelPardo89/AplicacionesMoviles/assets/106750741/d4671c10-e855-4ad7-be37-1c6fc75bae70)
 
-
-
-
-
-## DIAGRAMA ENTIDAD RELACIÓN
-
-![derAMPA](https://github.com/NahuelPardo89/AplicacionesMoviles/assets/106750741/4bc1e4fb-ce1c-4ee4-bed6-c42e52529656)
 
 ## MODELO RELACIONAL
 ![image](https://github.com/NahuelPardo89/AplicacionesMoviles/assets/106750741/b1515ad5-a6e2-4d6a-930b-9262081304b6)
