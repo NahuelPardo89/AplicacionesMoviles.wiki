@@ -13,14 +13,15 @@ Se adjunta el archivo con la documentación correspondiente a los casos de uso:
 
 ![derAMPA](https://github.com/NahuelPardo89/AplicacionesMoviles/assets/106750741/4bc1e4fb-ce1c-4ee4-bed6-c42e52529656)
 
-## Diagrama de clases
-
-
-![image](https://github.com/NahuelPardo89/AplicacionesMoviles/assets/106750741/d4671c10-e855-4ad7-be37-1c6fc75bae70)
-
 
 ## MODELO RELACIONAL
 ![image](https://github.com/NahuelPardo89/AplicacionesMoviles/assets/106750741/b1515ad5-a6e2-4d6a-930b-9262081304b6)
+
+## Diagrama de clases
+![image](https://github.com/NahuelPardo89/AplicacionesMoviles/assets/106750741/df351ced-8a95-44c2-8810-0fd2ed21b250)
+
+
+![image](https://github.com/NahuelPardo89/AplicacionesMoviles/assets/106750741/d4671c10-e855-4ad7-be37-1c6fc75bae70)
 
 
 ## Script SQL
