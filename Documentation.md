@@ -22,8 +22,6 @@ Entidad Rutina es una tabla auxiliar necesaria para nuestra aplicación, la mism
 ![image](https://github.com/NahuelPardo89/AplicacionesMoviles/assets/106750741/df351ced-8a95-44c2-8810-0fd2ed21b250)
 
 
-![image](https://github.com/NahuelPardo89/AplicacionesMoviles/assets/106750741/d4671c10-e855-4ad7-be37-1c6fc75bae70)
-
 
 ## Script SQL
 https://docs.google.com/document/d/1XUTBsMgWNVqmjrLbEKgWNK_5ddJVjWtBCzFZEUz1Zcw/edit?usp=sharing
