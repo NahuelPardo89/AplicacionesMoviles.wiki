@@ -15,7 +15,8 @@ Se adjunta el archivo con la documentación correspondiente a los casos de uso:
 
 
 ## MODELO RELACIONAL
-![image](https://github.com/NahuelPardo89/AplicacionesMoviles/assets/106750741/b1515ad5-a6e2-4d6a-930b-9262081304b6)
+![image](https://github.com/NahuelPardo89/AplicacionesMoviles/assets/106750741/191db603-c145-40b8-8efe-82ac08b9ac02)
+Entidad Rutina es una tabla auxiliar necesaria para nuestra aplicación, la misma se utiliza para cargar las tarjetas de Rutinas
 
 ## Diagrama de clases
 ![image](https://github.com/NahuelPardo89/AplicacionesMoviles/assets/106750741/df351ced-8a95-44c2-8810-0fd2ed21b250)
